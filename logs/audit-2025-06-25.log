@@ -1,0 +1,5 @@
+{"@timestamp":"2025-06-25T15:25:43.345+03:00","thread_name":"http-nio-8080-exec-2","logger_name":"AUDIT_LOGGER","level":"INFO","message":"User [ADMIN] - Action [CREATE_USER] - Details: Created user: ah288et.yil29maz@e2axample"}
+{"@timestamp":"2025-06-25T16:33:40.802+03:00","thread_name":"http-nio-8080-exec-1","logger_name":"AUDIT_LOGGER","level":"INFO","message":"User [ADMIN] - Action [CREATE_USER] - Details: Created user: ah288et.yil29wmaz@e2axample"}
+{"@timestamp":"2025-06-25T16:34:14.694+03:00","thread_name":"http-nio-8080-exec-8","logger_name":"AUDIT_LOGGER","level":"INFO","message":"User [ADMIN] - Action [CREATE_USER] - Details: Created user: ah288et.yil29wma2z@e2axample"}
+{"@timestamp":"2025-06-25T16:34:18.547+03:00","thread_name":"http-nio-8080-exec-7","logger_name":"AUDIT_LOGGER","level":"INFO","message":"User [ADMIN] - Action [CREATE_USER] - Details: Created user: ah2288et.yil29wma2z@e2axample"}
+{"@timestamp":"2025-06-25T16:34:20.971+03:00","thread_name":"http-nio-8080-exec-9","logger_name":"AUDIT_LOGGER","level":"INFO","message":"User [ADMIN] - Action [CREATE_USER] - Details: Created user: ah22288et.yil29wma2z@e2axample"}

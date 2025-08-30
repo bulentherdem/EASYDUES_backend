@@ -1,0 +1,2 @@
+{"@timestamp":"2025-07-10T13:39:21.616+03:00","thread_name":"http-nio-8080-exec-5","logger_name":"AUDIT_LOGGER","level":"INFO","message":"User [ADMIN] - Action [CREATE_USER] - Details: Created user: bu@d.com"}
+{"@timestamp":"2025-07-10T23:58:25.710+03:00","thread_name":"http-nio-8080-exec-3","logger_name":"AUDIT_LOGGER","level":"INFO","message":"User [ADMIN] - Action [CREATE_USER] - Details: Created user: bulent.herdem@gmail.com"}

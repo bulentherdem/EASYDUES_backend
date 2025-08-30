@@ -1,0 +1,1 @@
+{"@timestamp":"2025-07-21T21:40:16.097+03:00","thread_name":"http-nio-0.0.0.0-8080-exec-3","logger_name":"AUDIT_LOGGER","level":"INFO","message":"User [ADMIN] - Action [CREATE_USER] - Details: Created user: meliha.herdem@gmail.com"}

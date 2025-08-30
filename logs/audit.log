@@ -1,0 +1,4 @@
+{"@timestamp":"2025-08-22T22:34:32.059+03:00","thread_name":"http-nio-0.0.0.0-8080-exec-1","logger_name":"AUDIT_LOGGER","level":"INFO","message":"User [MANAGER] - Action [CREATE_USER] - Details: Created user: bulent.herdem@mail.com"}
+{"@timestamp":"2025-08-22T22:54:41.458+03:00","thread_name":"http-nio-0.0.0.0-8080-exec-6","logger_name":"AUDIT_LOGGER","level":"INFO","message":"User [MANAGER] - Action [CREATE_USER] - Details: Created user: bulent.herdem@gmail.com"}
+{"@timestamp":"2025-08-22T23:07:31.817+03:00","thread_name":"http-nio-0.0.0.0-8080-exec-5","logger_name":"AUDIT_LOGGER","level":"INFO","message":"User [MANAGER] - Action [CREATE_USER] - Details: Created user: abulent.herdem@gmail.com"}
+{"@timestamp":"2025-08-22T23:22:34.512+03:00","thread_name":"http-nio-0.0.0.0-8080-exec-4","logger_name":"AUDIT_LOGGER","level":"INFO","message":"User [MANAGER] - Action [CREATE_USER] - Details: Created user: bulent.herdem@gmail.com"}

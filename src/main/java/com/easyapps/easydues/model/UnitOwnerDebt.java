@@ -1,0 +1,49 @@
+package com.easyapps.easydues.model;
+
+import lombok.Data;
+import lombok.EqualsAndHashCode;
+import lombok.ToString;
+
+import javax.persistence.*;
+
+import org.hibernate.annotations.Where;
+
+@Data
+@Entity
+@Table(name = "t_unit_owner_debt")
+@EqualsAndHashCode(onlyExplicitlyIncluded = true, callSuper = true)
+@ToString(onlyExplicitlyIncluded = true, callSuper = true)
+@Where(clause = "rec_status <> 3")
+public class UnitOwnerDebt extends BaseEntity {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @EqualsAndHashCode.Include
+    @ToString.Include
+    private Long id;
+
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "unit_owner_id", nullable = false)
+    private UnitOwner unitOwner;
+
+    @Column(name = "rec_status", nullable = false)
+    private byte recStatusCode;
+   
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "fee_type_id", nullable = false)
+    private FeeType feeType;
+
+    @Column(name = "amount", nullable = false)
+    private Long amount;
+
+    @Column(name = "year", nullable = false)
+    private Integer year;
+
+    @Column(name = "month", nullable = false)
+    private Integer month;
+    
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "bulk_debt_id")
+    private BulkDebt bulkDebt;
+    
+}

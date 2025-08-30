@@ -1,0 +1,3 @@
+{"@timestamp":"2025-07-19T03:15:55.756+03:00","thread_name":"http-nio-0.0.0.0-8080-exec-1","logger_name":"AUDIT_LOGGER","level":"INFO","message":"User [ADMIN] - Action [CREATE_USER] - Details: Created user: bulent.herdem@gmail.com"}
+{"@timestamp":"2025-07-19T03:28:10.679+03:00","thread_name":"http-nio-0.0.0.0-8080-exec-2","logger_name":"AUDIT_LOGGER","level":"INFO","message":"User [ADMIN] - Action [CREATE_USER] - Details: Created user: bulent.herdem@gmail.com"}
+{"@timestamp":"2025-07-19T04:07:27.515+03:00","thread_name":"http-nio-0.0.0.0-8080-exec-1","logger_name":"AUDIT_LOGGER","level":"INFO","message":"User [ADMIN] - Action [CREATE_USER] - Details: Created user: aa@aa.a"}

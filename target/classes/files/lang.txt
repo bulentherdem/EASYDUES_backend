@@ -1,0 +1,180 @@
+-- EMAIL_ALREADY_REGISTERED
+INSERT INTO t_code_message (lang, code, message) VALUES
+('en', 'EMAIL_ALREADY_REGISTERED', 'Email is already registered.'),
+('zh', 'EMAIL_ALREADY_REGISTERED', '该电子邮件已被注册。'),
+('hi', 'EMAIL_ALREADY_REGISTERED', 'ईमेल पहले से पंजीकृत है।'),
+('es', 'EMAIL_ALREADY_REGISTERED', 'El correo electrónico ya está registrado.'),
+('fr', 'EMAIL_ALREADY_REGISTERED', 'L''email est déjà enregistré.'),
+('ar', 'EMAIL_ALREADY_REGISTERED', 'البريد الإلكتروني مسجل بالفعل.'),
+('bn', 'EMAIL_ALREADY_REGISTERED', 'ইমেইল ইতিমধ্যেই নিবন্ধিত।'),
+('ru', 'EMAIL_ALREADY_REGISTERED', 'Электронная почта уже зарегистрирована.'),
+('pt', 'EMAIL_ALREADY_REGISTERED', 'O e-mail já está registrado.'),
+('ur', 'EMAIL_ALREADY_REGISTERED', 'ای میل پہلے سے رجسٹرڈ ہے۔'),
+('tr', 'EMAIL_ALREADY_REGISTERED', 'Bu e-posta adresi zaten kayıtlı.'),
+('az', 'EMAIL_ALREADY_REGISTERED', 'E-poçt artıq qeydiyyatdan keçib.');
+
+-- USER_TYPE_REQUIRED
+INSERT INTO t_code_message (lang, code, message) VALUES
+('en', 'USER_TYPE_REQUIRED', 'User type is required.'),
+('zh', 'USER_TYPE_REQUIRED', '需要用户类型。'),
+('hi', 'USER_TYPE_REQUIRED', 'उपयोगकर्ता प्रकार आवश्यक है।'),
+('es', 'USER_TYPE_REQUIRED', 'Se requiere tipo de usuario.'),
+('fr', 'USER_TYPE_REQUIRED', 'Le type d''utilisateur est requis.'),
+('ar', 'USER_TYPE_REQUIRED', 'نوع المستخدم مطلوب.'),
+('bn', 'USER_TYPE_REQUIRED', 'ব্যবহারকারীর ধরন প্রয়োজন।'),
+('ru', 'USER_TYPE_REQUIRED', 'Требуется тип пользователя.'),
+('pt', 'USER_TYPE_REQUIRED', 'O tipo de usuário é obrigatório.'),
+('ur', 'USER_TYPE_REQUIRED', 'صارف کی قسم درکار ہے۔'),
+('tr', 'USER_TYPE_REQUIRED', 'Kullanıcı tipi gereklidir.'),
+('az', 'USER_TYPE_REQUIRED', 'İstifadəçi tipi tələb olunur.');
+
+-- LANGUAGE_CODE_REQUIRED
+INSERT INTO t_code_message (lang, code, message) VALUES
+('en', 'LANGUAGE_CODE_REQUIRED', 'Internal Server Error! Language Code is required.'),
+('zh', 'LANGUAGE_CODE_REQUIRED', '内部服务器错误！需要语言代码。'),
+('hi', 'LANGUAGE_CODE_REQUIRED', 'आंतरिक सर्वर त्रुटि! भाषा कोड आवश्यक है।'),
+('es', 'LANGUAGE_CODE_REQUIRED', '¡Error interno del servidor! Se requiere el código de idioma.'),
+('fr', 'LANGUAGE_CODE_REQUIRED', 'Erreur interne du serveur ! Le code de langue est requis.'),
+('ar', 'LANGUAGE_CODE_REQUIRED', 'خطأ داخلي في الخادم! رمز اللغة مطلوب.'),
+('bn', 'LANGUAGE_CODE_REQUIRED', 'ইন্টারনাল সার্ভার এরর! ভাষা কোড প্রয়োজন।'),
+('ru', 'LANGUAGE_CODE_REQUIRED', 'Внутренняя ошибка сервера! Требуется код языка.'),
+('pt', 'LANGUAGE_CODE_REQUIRED', 'Erro interno do servidor! Código de idioma obrigatório.'),
+('ur', 'LANGUAGE_CODE_REQUIRED', 'اندرونی سرور خرابی! زبان کا کوڈ درکار ہے۔'),
+('tr', 'LANGUAGE_CODE_REQUIRED', 'Dahili Sunucu Hatası! Dil kodu gereklidir.'),
+('az', 'LANGUAGE_CODE_REQUIRED', 'Daxili server xətası! Dil kodu tələb olunur.');
+
+-- USER_REGISTRATION_SUCCESS
+INSERT INTO t_code_message (lang, code, message) VALUES
+('en', 'USER_REGISTRATION_SUCCESS', 'User registration successful. Please check your email to activate your account.'),
+('zh', 'USER_REGISTRATION_SUCCESS', '用户注册成功。请检查您的电子邮件以激活帐户。'),
+('hi', 'USER_REGISTRATION_SUCCESS', 'उपयोगकर्ता पंजीकरण सफल रहा। कृपया अपने खाते को सक्रिय करने के लिए अपना ईमेल जांचें।'),
+('es', 'USER_REGISTRATION_SUCCESS', 'Registro de usuario exitoso. Por favor, revise su correo electrónico para activar su cuenta.'),
+('fr', 'USER_REGISTRATION_SUCCESS', 'Inscription réussie. Veuillez vérifier votre e-mail pour activer votre compte.'),
+('ar', 'USER_REGISTRATION_SUCCESS', 'تم تسجيل المستخدم بنجاح. يرجى التحقق من بريدك الإلكتروني لتفعيل حسابك.'),
+('bn', 'USER_REGISTRATION_SUCCESS', 'ব্যবহারকারী নিবন্ধন সফল হয়েছে। আপনার অ্যাকাউন্ট সক্রিয় করতে অনুগ্রহ করে আপনার ইমেইল চেক করুন।'),
+('ru', 'USER_REGISTRATION_SUCCESS', 'Регистрация прошла успешно. Пожалуйста, проверьте свою электронную почту, чтобы активировать аккаунт.'),
+('pt', 'USER_REGISTRATION_SUCCESS', 'Registro de usuário bem-sucedido. Verifique seu e-mail para ativar sua conta.'),
+('ur', 'USER_REGISTRATION_SUCCESS', 'صارف کی رجسٹریشن کامیاب رہی۔ براہ کرم اپنے اکاؤنٹ کو فعال کرنے کے لیے ای میل چیک کریں۔'),
+('tr', 'USER_REGISTRATION_SUCCESS', 'Kullanıcı kaydı başarılı. Lütfen hesabınızı aktifleştirmek için e-postanızı kontrol edin.'),
+('az', 'USER_REGISTRATION_SUCCESS', 'İstifadəçi qeydiyyatı uğurla tamamlandı. Zəhmət olmasa hesabınızı aktivləşdirmək üçün e-poçtunuzu yoxlayın.');
+
+-- USER_REGISTRATION_UNEXPECTED_ERROR
+INSERT INTO t_code_message (lang, code, message) VALUES
+('en', 'USER_REGISTRATION_UNEXPECTED_ERROR', 'An unexpected error occurred during user registration.'),
+('zh', 'USER_REGISTRATION_UNEXPECTED_ERROR', '用户注册过程中发生意外错误。'),
+('hi', 'USER_REGISTRATION_UNEXPECTED_ERROR', 'उपयोगकर्ता पंजीकरण के दौरान एक अप्रत्याशित त्रुटि हुई।'),
+('es', 'USER_REGISTRATION_UNEXPECTED_ERROR', 'Se produjo un error inesperado durante el registro del usuario.'),
+('fr', 'USER_REGISTRATION_UNEXPECTED_ERROR', 'Une erreur inattendue s''est produite lors de l''inscription de l''utilisateur.'),
+('ar', 'USER_REGISTRATION_UNEXPECTED_ERROR', 'حدث خطأ غير متوقع أثناء تسجيل المستخدم.'),
+('bn', 'USER_REGISTRATION_UNEXPECTED_ERROR', 'ব্যবহারকারী নিবন্ধনের সময় একটি অপ্রত্যাশিত ত্রুটি ঘটেছে।'),
+('ru', 'USER_REGISTRATION_UNEXPECTED_ERROR', 'Произошла непредвиденная ошибка при регистрации пользователя.'),
+('pt', 'USER_REGISTRATION_UNEXPECTED_ERROR', 'Ocorreu um erro inesperado durante o registro do usuário.'),
+('ur', 'USER_REGISTRATION_UNEXPECTED_ERROR', 'صارف کی رجسٹریشن کے دوران ایک غیر متوقع خرابی پیش آئی۔'),
+('tr', 'USER_REGISTRATION_UNEXPECTED_ERROR', 'Kullanıcı kaydı sırasında beklenmeyen bir hata oluştu.'),
+('az', 'USER_REGISTRATION_UNEXPECTED_ERROR', 'İstifadəçi qeydiyyatı zamanı gözlənilməz bir xəta baş verdi.');
+
+-- USER_NOT_FOUND
+INSERT INTO t_code_message (lang, code, message) VALUES
+('en', 'USER_NOT_FOUND', 'User not found.'),
+('zh', 'USER_NOT_FOUND', '未找到用户。'),
+('hi', 'USER_NOT_FOUND', 'उपयोगकर्ता नहीं मिला।'),
+('es', 'USER_NOT_FOUND', 'Usuario no encontrado.'),
+('fr', 'USER_NOT_FOUND', 'Utilisateur non trouvé.'),
+('ar', 'USER_NOT_FOUND', 'المستخدم غير موجود.'),
+('bn', 'USER_NOT_FOUND', 'ব্যবহারকারী পাওয়া যায়নি।'),
+('ru', 'USER_NOT_FOUND', 'Пользователь не найден.'),
+('pt', 'USER_NOT_FOUND', 'Usuário não encontrado.'),
+('ur', 'USER_NOT_FOUND', 'صارف نہیں ملا۔'),
+('tr', 'USER_NOT_FOUND', 'Kullanıcı bulunamadı.'),
+('az', 'USER_NOT_FOUND', 'İstifadəçi tapılmadı.');
+
+-- USER_FETCH_SUCCESS
+INSERT INTO t_code_message (lang, code, message) VALUES
+('en', 'USER_FETCH_SUCCESS', 'User fetched successfully.'),
+('zh', 'USER_FETCH_SUCCESS', '用户获取成功。'),
+('hi', 'USER_FETCH_SUCCESS', 'उपयोगकर्ता सफलतापूर्वक प्राप्त हुआ।'),
+('es', 'USER_FETCH_SUCCESS', 'Usuario obtenido con éxito.'),
+('fr', 'USER_FETCH_SUCCESS', 'Utilisateur récupéré avec succès.'),
+('ar', 'USER_FETCH_SUCCESS', 'تم جلب المستخدم بنجاح.'),
+('bn', 'USER_FETCH_SUCCESS', 'ব্যবহারকারী সফলভাবে আনা হয়েছে।'),
+('ru', 'USER_FETCH_SUCCESS', 'Пользователь успешно получен.'),
+('pt', 'USER_FETCH_SUCCESS', 'Usuário obtido com sucesso.'),
+('ur', 'USER_FETCH_SUCCESS', 'صارف کامیابی سے حاصل کر لیا گیا۔'),
+('tr', 'USER_FETCH_SUCCESS', 'Kullanıcı başarıyla getirildi.'),
+('az', 'USER_FETCH_SUCCESS', 'İstifadəçi uğurla əldə edildi.');
+
+-- INVALID_USER_OR_PASSWORD
+INSERT INTO t_code_message (lang, code, message) VALUES
+('en', 'INVALID_USER_OR_PASSWORD', 'Invalid user or password.'),
+('zh', 'INVALID_USER_OR_PASSWORD', '无效的用户名或密码。'),
+('hi', 'INVALID_USER_OR_PASSWORD', 'अमान्य उपयोगकर्ता या पासवर्ड।'),
+('es', 'INVALID_USER_OR_PASSWORD', 'Usuario o contraseña inválidos.'),
+('fr', 'INVALID_USER_OR_PASSWORD', 'Utilisateur ou mot de passe invalide.'),
+('ar', 'INVALID_USER_OR_PASSWORD', 'المستخدم أو كلمة المرور غير صحيحة.'),
+('bn', 'INVALID_USER_OR_PASSWORD', 'অবৈধ ব্যবহারকারী বা পাসওয়ার্ড।'),
+('ru', 'INVALID_USER_OR_PASSWORD', 'Неверное имя пользователя или пароль.'),
+('pt', 'INVALID_USER_OR_PASSWORD', 'Usuário ou senha inválidos.'),
+('ur', 'INVALID_USER_OR_PASSWORD', 'غلط صارف یا پاس ورڈ۔'),
+('tr', 'INVALID_USER_OR_PASSWORD', 'Geçersiz kullanıcı adı veya şifre.'),
+('az', 'INVALID_USER_OR_PASSWORD', 'Yanlış istifadəçi adı və ya parol.');
+
+-- USER_LOGIN_SUCCESS
+INSERT INTO t_code_message (lang, code, message) VALUES
+('en', 'USER_LOGIN_SUCCESS', 'User login successful.'),
+('zh', 'USER_LOGIN_SUCCESS', '用户登录成功。'),
+('hi', 'USER_LOGIN_SUCCESS', 'उपयोगकर्ता लॉगिन सफल।'),
+('es', 'USER_LOGIN_SUCCESS', 'Inicio de sesión exitoso.'),
+('fr', 'USER_LOGIN_SUCCESS', 'Connexion utilisateur réussie.'),
+('ar', 'USER_LOGIN_SUCCESS', 'تم تسجيل دخول المستخدم بنجاح.'),
+('bn', 'USER_LOGIN_SUCCESS', 'ব্যবহারকারী সফলভাবে লগইন করেছেন।'),
+('ru', 'USER_LOGIN_SUCCESS', 'Вход пользователя выполнен успешно.'),
+('pt', 'USER_LOGIN_SUCCESS', 'Login do usuário bem-sucedido.'),
+('ur', 'USER_LOGIN_SUCCESS', 'صارف کامیابی سے لاگ ان ہوگیا۔'),
+('tr', 'USER_LOGIN_SUCCESS', 'Kullanıcı giriş işlemi başarılı.'),
+('az', 'USER_LOGIN_SUCCESS', 'İstifadəçi uğurla daxil oldu.');
+
+-- USER_NOT_ACTIVE
+INSERT INTO t_code_message (lang, code, message) VALUES
+('en', 'USER_NOT_ACTIVE', 'Your account is inactive. Please check your email to activate it.'),
+('zh', 'USER_NOT_ACTIVE', '您的账户未激活。请检查您的电子邮件以完成激活。'),
+('hi', 'USER_NOT_ACTIVE', 'आपका खाता सक्रिय नहीं है। कृपया सक्रिय करने के लिए अपना ईमेल जांचें।'),
+('es', 'USER_NOT_ACTIVE', 'Tu cuenta no está activa. Por favor revisa tu correo electrónico para activarla.'),
+('fr', 'USER_NOT_ACTIVE', 'Votre compte est inactif. Veuillez vérifier votre e-mail pour l’activer.'),
+('ar', 'USER_NOT_ACTIVE', 'حسابك غير نشط. يرجى التحقق من بريدك الإلكتروني لتفعيله.'),
+('bn', 'USER_NOT_ACTIVE', 'আপনার অ্যাকাউন্ট সক্রিয় নয়। অনুগ্রহ করে অ্যাক্টিভেশনের জন্য আপনার ইমেইল চেক করুন।'),
+('ru', 'USER_NOT_ACTIVE', 'Ваш аккаунт не активен. Пожалуйста, проверьте электронную почту для активации.'),
+('pt', 'USER_NOT_ACTIVE', 'Sua conta está inativa. Verifique seu e-mail para ativá-la.'),
+('ur', 'USER_NOT_ACTIVE', 'آپ کا اکاؤنٹ غیر فعال ہے۔ براہ کرم اسے فعال کرنے کے لیے اپنا ای میل چیک کریں۔'),
+('tr', 'USER_NOT_ACTIVE', 'Hesabınız aktif değil. Lütfen hesabınızı aktifleştirmek için e-postanızı kontrol edin.'),
+('az', 'USER_NOT_ACTIVE', 'Hesabınız aktiv deyil. Zəhmət olmasa aktivləşdirmək üçün e-poçtunuzu yoxlayın.');
+
+-- INVALID_ACTIVATION_TOKEN
+INSERT INTO t_code_message (lang, code, message) VALUES
+('en', 'INVALID_ACTIVATION_TOKEN', 'Invalid or expired activation token. Please check your email or request a new activation.'),
+('zh', 'INVALID_ACTIVATION_TOKEN', '激活令牌无效或已过期。请检查您的电子邮件或请求新的激活。'),
+('hi', 'INVALID_ACTIVATION_TOKEN', 'अवैध या समाप्त सक्रियण टोकन। कृपया अपना ईमेल जांचें या नया सक्रियण अनुरोध करें।'),
+('es', 'INVALID_ACTIVATION_TOKEN', 'Token de activación inválido o expirado. Por favor, revise su correo electrónico o solicite una nueva activación.'),
+('fr', 'INVALID_ACTIVATION_TOKEN', 'Jeton d''activation invalide ou expiré. Veuillez vérifier votre e-mail ou demander une nouvelle activation.'),
+('ar', 'INVALID_ACTIVATION_TOKEN', 'رمز التفعيل غير صالح أو منتهي الصلاحية. يرجى التحقق من بريدك الإلكتروني أو طلب تفعيل جديد.'),
+('bn', 'INVALID_ACTIVATION_TOKEN', 'অবৈধ বা মেয়াদোত্তীর্ণ অ্যাক্টিভেশন টোকেন। অনুগ্রহ করে আপনার ইমেইল চেক করুন বা নতুন অ্যাক্টিভেশন অনুরোধ করুন।'),
+('ru', 'INVALID_ACTIVATION_TOKEN', 'Недопустимый или просроченный токен активации. Пожалуйста, проверьте свою электронную почту или запросите новую активацию.'),
+('pt', 'INVALID_ACTIVATION_TOKEN', 'Token de ativação inválido ou expirado. Verifique seu e-mail ou solicite uma nova ativação.'),
+('ur', 'INVALID_ACTIVATION_TOKEN', 'غیر موزوں یا ختم شدہ ایکٹیویشن ٹوکن۔ براہ کرم اپنا ای میل چیک کریں یا نیا ایکٹیویشن طلب کریں۔'),
+('tr', 'INVALID_ACTIVATION_TOKEN', 'Aktivasyon bağlantısı geçersiz veya süresi dolmuş. Lütfen e-postanızı kontrol ediniz ya da yeni bir aktivasyon isteyiniz.'),
+('az', 'INVALID_ACTIVATION_TOKEN', 'Aktivasiya linki etibarsız və ya vaxtı bitmişdir. Zəhmət olmasa e-poçtunuzu yoxlayın və ya yeni aktivasiya istəyin.');
+
+-- ACCOUNT_ACTIVATED_SUCCESSFULLY
+INSERT INTO t_code_message (lang, code, message) VALUES
+('en', 'ACCOUNT_ACTIVATED_SUCCESSFULLY', 'Account activated successfully.'),
+('zh', 'ACCOUNT_ACTIVATED_SUCCESSFULLY', '账户激活成功。'),
+('hi', 'ACCOUNT_ACTIVATED_SUCCESSFULLY', 'खाता सफलतापूर्वक सक्रिय किया गया।'),
+('es', 'ACCOUNT_ACTIVATED_SUCCESSFULLY', 'Cuenta activada con éxito.'),
+('fr', 'ACCOUNT_ACTIVATED_SUCCESSFULLY', 'Compte activé avec succès.'),
+('ar', 'ACCOUNT_ACTIVATED_SUCCESSFULLY', 'تم تفعيل الحساب بنجاح.'),
+('bn', 'ACCOUNT_ACTIVATED_SUCCESSFULLY', 'অ্যাকাউন্ট সফলভাবে সক্রিয় হয়েছে।'),
+('ru', 'ACCOUNT_ACTIVATED_SUCCESSFULLY', 'Аккаунт успешно активирован.'),
+('pt', 'ACCOUNT_ACTIVATED_SUCCESSFULLY', 'Conta ativada com sucesso.'),
+('ur', 'ACCOUNT_ACTIVATED_SUCCESSFULLY', 'اکاؤنٹ کامیابی سے فعال ہوگیا۔'),
+('tr', 'ACCOUNT_ACTIVATED_SUCCESSFULLY', 'Hesap başarıyla aktifleştirildi.'),
+('az', 'ACCOUNT_ACTIVATED_SUCCESSFULLY', 'Hesab uğurla aktivləşdirildi.');
+
